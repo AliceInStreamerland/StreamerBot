@@ -1,0 +1,54 @@
+*Please note - You may use any of these for your own streams. Use them as an example and feel free to do modifications and improvements. Feel free to share improvements with me!*
+
+List of projects:
+
+- DND Character Generator
+This is a vibes-based character generator created for use with streamer bot
+It uses random tables to generate the character
+Simple setup - just needs an execute code option on channel point reward
+
+
+- Raid (Shoutout folder)
+Simple example raid message that calls out who's raiding, # of viewers and what game they're playing. 
+My raid trigger also automatically does a shoutout. Handled by streamer bot
+
+
+- Shoutout
+Displays a druid-themed html snippet with user's image, name, and last game played for the shoutout
+(Feel free to change the colours for your own use-case)
+NOTE: I have a hardcoded file path for where the html file is. Update that for your use case. You'll also need to update the browser source 
+Also: In order to trigger changes, there's a hidden JSON behind the scenes that is generated in the same folder as the html
+
+SETUP: 
+Trigger = Twitch > Moderation > Shoutout Created
+Execute Code for the snippet
+Put a browser source in OBS to show/hide set to your html file's location 
+
+
+- Randomized Weather
+Currently has nine forms: Rain, Snow, Leaves, Sakura Petals, Bees, More...
+Different random intensities
+NOTE: I have a hardcoded file path for where the html file is. Update that for your use case. You'll also need to update the browser source 
+Also: In order to trigger changes, there's a hidden JSON behind the scenes that is generated in the same folder as the html
+
+SETUP: Trigger = Twitch > Point Redemption
+Execute code with the snippet
+Add a browser source, full screen, for the weather effect set to your html file's location
+
+
+- Clax Alerts
+NOTE: Uses AI as a chatbot to randomize outputs sometimes
+[NO AI ART IS EVER USED! WE SUPPORT REAL ARTISTS / WRITERS!]
+Placeholder image is the official WotC Kobold from 2014 
+Claude is used for response generation
+ElevenLabs for text to speech conversion
+
+Streamer Bot Global Variables Needed (case sensitive)
+claudeApiKey ; elevenKey ; personality ; voiceId 
+
+I have alerts for
+- Chat Asks Clax (a point redeem)
+- First Chat Message in 10+ minutes (to remind me to check chat)
+- No chat message for 15+ minutes (to fill dead-air potentially)
+- Ads incoming (because I always miss the warnings otherwise)
+
